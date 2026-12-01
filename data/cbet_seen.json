@@ -1,4 +1,25 @@
 {
+  "CBET5786": {
+    "id": "CBET5786",
+    "title": "(7890) YASUOFUKUI",
+    "date": "2026-12-01 01:56:53 UTC (2026-12-01 09:56:53 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005786.txt",
+    "_sent": true
+  },
+  "CBET5785": {
+    "id": "CBET5785",
+    "title": "COMET C/2026 V4 (GOTO)",
+    "date": "2026-12-01 01:49:43 UTC (2026-12-01 09:49:43 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005785.txt",
+    "_sent": true
+  },
+  "CBET5784": {
+    "id": "CBET5784",
+    "title": "COMET C/2026 V3 (LEMMON)",
+    "date": "2026-12-01 01:49:40 UTC (2026-12-01 09:49:40 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005784.txt",
+    "_sent": true
+  },
   "CBET5782": {
     "id": "CBET5782",
     "title": "COMET P/2015 X3 (PANSTARRS) = 2026 TT_127",
