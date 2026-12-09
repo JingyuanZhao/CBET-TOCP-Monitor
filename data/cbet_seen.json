@@ -1,4 +1,25 @@
 {
+  "CBET5790": {
+    "id": "CBET5790",
+    "title": "COMET C/2026 X1 (ATLAS)",
+    "date": "2026-12-08 23:28:17 UTC (2026-12-09 07:28:17 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005790.txt",
+    "_sent": true
+  },
+  "CBET5789": {
+    "id": "CBET5789",
+    "title": "(374038) 2004 HW",
+    "date": "2026-12-08 22:20:42 UTC (2026-12-09 06:20:42 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005789.txt",
+    "_sent": true
+  },
+  "CBET5788": {
+    "id": "CBET5788",
+    "title": "COMET C/2026 W2 (LEONARD)",
+    "date": "2026-12-08 22:11:09 UTC (2026-12-09 06:11:09 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005788.txt",
+    "_sent": true
+  },
   "CBET5787": {
     "id": "CBET5787",
     "title": "COMET C/2026 W1 (SUN-GAO)",
