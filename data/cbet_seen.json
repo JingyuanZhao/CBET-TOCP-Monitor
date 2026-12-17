@@ -1,4 +1,25 @@
 {
+  "CBET5795": {
+    "id": "CBET5795",
+    "title": "(5415) LYANZURIDI",
+    "date": "2026-12-17 17:18:43 UTC (2026-12-18 01:18:43 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005795.txt",
+    "_sent": true
+  },
+  "CBET5794": {
+    "id": "CBET5794",
+    "title": "COMET C/2026 X3 (PANSTARRS)",
+    "date": "2026-12-17 17:18:38 UTC (2026-12-18 01:18:38 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005794.txt",
+    "_sent": true
+  },
+  "CBET5793": {
+    "id": "CBET5793",
+    "title": "(33925) 2000 LB_27",
+    "date": "2026-12-17 17:18:32 UTC (2026-12-18 01:18:32 UTC+8)",
+    "url": "http://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005793.txt",
+    "_sent": true
+  },
   "CBET5792": {
     "id": "CBET5792",
     "title": "COMET C/2026 X2 (LIAO-GAO)",
